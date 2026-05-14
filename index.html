@@ -12,53 +12,53 @@
 </head>
 <body class="page__body">
 
-  <!-- шапка сайта -->
+  <!-- шапка  -->
   <header class="header">
     <div class="header__container container">
       <div class="header__wrapper">
         
-        <!-- логотип и навигация -->
-        <div class="header__brand">
-          <a href="/" class="header__logo">ТехноАренда</a>
+        <!-- логотип -->
+        <a href="./index.html" class="header__logo">ТехноАренда</a>
+        
+        <!-- левая часть: навигация (десктоп) -->
+        <nav class="header__nav nav">
+          <a class="nav__link" href="#categories">Категории</a>
+          <a class="nav__link" href="#about">О нас</a>
+          <a class="nav__link" href="#benefits">Поддержка</a>
+        </nav>
+        
+        <!-- правая часть: кнопки + бургер -->
+        <div class="header__actions">
           
-          <!-- десктоп-меню -->
-          <nav class="header__nav nav">
-            <a class="nav__link" href="#categories">Категории</a>
-            <a class="nav__link" href="#about">О нас</a>
-            <a class="nav__link" href="#benefits">Поддержка</a>
-          </nav>
+          <!-- кнопки авторизации (десктоп) -->
+          <a class="btn btn--ghost" href="./login.html">Войти</a>
+          <a class="btn btn--primary" href="./dashboard.html">Личный кабинет</a>
           
-          <!-- бургер-кнопка -->
+          <!-- бургер-кнопка (только мобильные) -->
           <button class="header__burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
             <span class="header__burger-icon"></span>
           </button>
+          
         </div>
-
-        <!-- кнопки авторизации  -->
-        <div class="header__actions">
-          <a class="btn btn--ghost" href="login.html">Войти</a>
-          <a class="btn btn--primary" href="dashboard.html">Личный кабинет</a>
-        </div>
-
       </div>
     </div>
     
-    <!-- мобильное меню  -->
+    <!-- мобильное меню (выпадающее справа) -->
     <div class="header__mobile-menu" id="mobile-menu" hidden>
       <nav class="header__mobile-nav">
         <a class="header__mobile-link" href="#categories">Категории</a>
         <a class="header__mobile-link" href="#about">О нас</a>
         <a class="header__mobile-link" href="#benefits">Поддержка</a>
         <hr class="header__mobile-divider"/>
-        <a class="header__mobile-link" href="login.html">Войти</a>
-        <a class="header__mobile-link header__mobile-link--primary" href="dashboard.html">Личный кабинет</a>
+        <a class="header__mobile-link" href="./login.html">Войти</a>
+        <a class="header__mobile-link header__mobile-link--primary" href="./dashboard.html">Личный кабинет</a>
       </nav>
     </div>
   </header>
 
   <main class="main">
     
-    <!-- главный баннер -->
+    <!-- hero-секция: главный баннер -->
     <section class="hero" id="hero">
       <div class="hero__container container">
         <div class="hero__grid">
@@ -67,8 +67,8 @@
             <h1 class="hero__title">Профессиональная техника — в один клик</h1>
             <p class="hero__subtitle">Надежный маркетплейс для аренды спецтехники и электроинструмента. Проверенное оборудование с полной страховкой и доставкой до объекта.</p>
             <div class="hero__actions">
-              <a class="btn btn--accent" href="catalog.html">Арендовать технику</a>
-              <a class="btn btn--outline" href="404.html">Узнать больше</a>
+              <a class="btn btn--accent" href="./catalog.html">Арендовать технику</a>
+              <a class="btn btn--outline" href="./404.html">Узнать больше</a>
             </div>
           </div>
 
@@ -76,7 +76,7 @@
             <div class="hero__image-wrapper">
               <img 
                 class="hero__image" 
-                src="images/content/hero-tool.png" 
+                src="./images/content/hero-tool.png" 
                 alt="Профессиональный электроинструмент"
                 width="400" 
                 height="400"
@@ -93,11 +93,21 @@
     <section class="trust-bar" id="trust">
       <div class="trust-bar__container container">
         <div class="trust-bar__logos">
-          <img class="trust-bar__logo" src="images/logos/bosch.svg" alt="Bosch" width="120" height="40" loading="lazy"/>
-          <img class="trust-bar__logo" src="images/logos/makita.svg" alt="Makita" width="120" height="40" loading="lazy"/>
-          <img class="trust-bar__logo" src="images/logos/hilti.svg" alt="Hilti" width="120" height="40" loading="lazy"/>
-          <img class="trust-bar__logo" src="images/logos/cat.svg" alt="Caterpillar" width="120" height="40" loading="lazy"/>
-          <img class="trust-bar__logo" src="images/logos/dewalt.svg" alt="DeWalt" width="120" height="40" loading="lazy"/>
+          <div class="trust-bar__logo-item">
+            <img class="trust-bar__logo" src="./images/logos/bosch.svg" alt="Bosch" width="120" height="40" loading="lazy"/>
+          </div>
+          <div class="trust-bar__logo-item">
+            <img class="trust-bar__logo" src="./images/logos/makita.svg" alt="Makita" width="120" height="40" loading="lazy"/>
+          </div>
+          <div class="trust-bar__logo-item">
+            <img class="trust-bar__logo" src="./images/logos/hilti.svg" alt="Hilti" width="120" height="40" loading="lazy"/>
+          </div>
+          <div class="trust-bar__logo-item">
+            <img class="trust-bar__logo" src="./images/logos/cat.svg" alt="Caterpillar" width="120" height="40" loading="lazy"/>
+          </div>
+          <div class="trust-bar__logo-item">
+            <img class="trust-bar__logo" src="./images/logos/dewalt.svg" alt="DeWalt" width="120" height="40" loading="lazy"/>
+          </div>
         </div>
       </div>
     </section>
@@ -111,10 +121,10 @@
           
           <!-- карточка: спецтехника -->
           <article class="category-card category-card--large">
-            <a href="catalog.html" class="category-card__link-wrapper">
+            <a href="./catalog.html" class="category-card__link-wrapper">
               <img 
                 class="category-card__image" 
-                src="images/content/category-heavy.png" 
+                src="./images/content/category-heavy.png" 
                 alt="Спецтехника на строительной площадке"
                 width="800" 
                 height="400"
@@ -132,10 +142,10 @@
 
           <!-- карточка: электроинструмент -->
           <article class="category-card">
-            <a href="catalog.html" class="category-card__link-wrapper">
+            <a href="./catalog.html" class="category-card__link-wrapper">
               <img 
                 class="category-card__image" 
-                src="images/content/category-tools.jpg" 
+                src="./images/content/category-tools.jpg" 
                 alt="Набор профессионального электроинструмента"
                 width="400" 
                 height="400"
@@ -152,10 +162,10 @@
 
           <!-- карточка: садовая техника -->
           <article class="category-card">
-            <a href="catalog.html" class="category-card__link-wrapper">
+            <a href="./catalog.html" class="category-card__link-wrapper">
               <img 
                 class="category-card__image" 
-                src="images/content/category-garden.jpg" 
+                src="./images/content/category-garden.jpg" 
                 alt="Профессиональная садовая техника"
                 width="400" 
                 height="400"
@@ -172,10 +182,10 @@
 
           <!-- карточка: клининг -->
           <article class="category-card category-card--wide">
-            <a href="catalog.html" class="category-card__link-wrapper">
+            <a href="./catalog.html" class="category-card__link-wrapper">
               <img 
                 class="category-card__image" 
-                src="images/content/category-cleaning.jpg" 
+                src="./images/content/category-cleaning.jpg" 
                 alt="Промышленное клининговое оборудование"
                 width="800" 
                 height="400"
@@ -240,7 +250,7 @@
           <div class="about__media">
             <img 
               class="about__image" 
-              src="images/content/about-warehouse.jpg" 
+              src="./images/content/about-warehouse.jpg" 
               alt="Склад промышленного оборудования ТехноАренда"
               width="600" 
               height="450"
@@ -252,7 +262,7 @@
             <p class="about__text">
               ТехноАренда — это современная платформа, объединяющая владельцев техники и арендаторов. Мы берем на себя проверку исправности, логистику и страхование, чтобы вы могли сосредоточиться на главном — вашей работе.
             </p>
-            <a href="404.html" class="about__link">
+            <a href="./404.html" class="about__link">
               Наша история
               <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
             </a>
@@ -276,7 +286,7 @@
             <div class="testimonial-card__author">
               <img 
                 class="testimonial-card__avatar" 
-                src="images/avatars/user_icon.png" 
+                src="./images/avatars/user_icon.png" 
                 alt="Давид Д."
                 width="48" 
                 height="48"
@@ -300,12 +310,12 @@
             <p class="testimonial-card__text">«Логистика безупречна. Нам нужен был 5-тонный экскаватор на объекте в течение 12 часов, и ТехноАренда доставила идеально обслуженную технику точно в срок. Это спасло график нашего проекта.»</p>
           </blockquote>
 
-          <!-- отзыв 2  -->
+          <!-- отзыв 2 -->
           <blockquote class="testimonial-card">
             <div class="testimonial-card__author">
               <img 
                 class="testimonial-card__avatar" 
-                src="images/avatars/user_icon.png" 
+                src="./images/avatars/user_icon.png" 
                 alt="Анна К."
                 width="48" 
                 height="48"
@@ -334,7 +344,7 @@
             <div class="testimonial-card__author">
               <img 
                 class="testimonial-card__avatar" 
-                src="images/avatars/user_icon.png" 
+                src="./images/avatars/user_icon.png" 
                 alt="Михаил П."
                 width="48" 
                 height="48"
@@ -369,8 +379,8 @@
           <h2 class="cta__title">Готовы масштабировать свой бизнес?</h2>
           <p class="cta__subtitle">Присоединяйтесь к тысячам профессионалов и получите доступ к высококачественному оборудованию с промышленной точностью.</p>
           <div class="cta__actions">
-            <a class="btn btn--light" href="catalog.html">Арендовать сейчас</a>
-            <a class="btn btn--outline btn--outline--light" href="404.html">Связаться с отделом продаж</a>
+            <a class="btn btn--light" href="./catalog.html">Арендовать сейчас</a>
+            <a class="btn btn--outline btn--outline--light" href="./404.html">Связаться с отделом продаж</a>
           </div>
         </div>
       </div>
@@ -391,7 +401,7 @@
         <nav class="footer__nav">
           <h4 class="footer__nav-title">Компания</h4>
           <ul class="footer__nav-list">
-            <li><a class="footer__nav-link" href="catalog.html">Каталог</a></li>
+            <li><a class="footer__nav-link" href="./catalog.html">Каталог</a></li>
             <li><a class="footer__nav-link" href="#about">О нас</a></li>
             <li><a class="footer__nav-link" href="#benefits">Поддержка</a></li>
           </ul>
@@ -420,14 +430,14 @@
       <div class="footer__bottom">
         <p class="footer__copyright">© 2026 ТехноАренда. Все права защищены.</p>
         <div class="footer__legal">
-          <a class="footer__legal-link" href="404.html">Политика конфиденциальности</a>
-          <a class="footer__legal-link" href="404.html">Условия использования</a>
+          <a class="footer__legal-link" href="./404.html">Политика конфиденциальности</a>
+          <a class="footer__legal-link" href="./404.html">Условия использования</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="./js/main.js"></script>
   
 </body>
 </html>

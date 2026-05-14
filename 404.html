@@ -5,12 +5,13 @@
   <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
   <title>404 — Страница не найдена | ТехноАренда</title>
   
+  <!-- шрифты и иконки -->
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
   
-  <link rel="stylesheet" href="css/main.css"/>
-  <link rel="stylesheet" href="css/auth.css"/>
-  <link rel="stylesheet" href="css/error.css"/>
+  <!-- стили -->
+  <link rel="stylesheet" href="./css/main.css"/>
+  <link rel="stylesheet" href="./css/auth.css"/>
 </head>
 <body class="page__body error__page">
 
@@ -20,10 +21,11 @@
       <div class="error-header__inner">
         
         <!-- логотип -->
-        <a href="/" class="error-header__logo">ТехноАренда</a>
+        <a href="./index.html" class="error-header__logo">ТехноАренда</a>
         
         <!-- ссылка на главную -->
-        <a class="error-header__home-link" href="/">
+        <a class="error-header__home-link" href="./index.html">
+          <span class="material-symbols-outlined error-header__home-icon" aria-hidden="true">arrow_back</span>
           <span class="error-header__home-text">На главную</span>
         </a>
         
@@ -53,7 +55,7 @@
         </p>
         
         <!-- кнопка возврата -->
-        <a class="error-card__btn btn btn--accent" href="/">
+        <a class="error-card__btn btn btn--accent" href="./index.html">
           <span class="material-symbols-outlined error-card__btn-icon" aria-hidden="true">arrow_back</span>
           Вернуться на главную
         </a>

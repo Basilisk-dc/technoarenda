@@ -5,11 +5,9 @@
   <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
   <title>Каталог техники — ТехноАренда</title>
   
-  <!-- шрифты и иконки -->
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
   
-  <!-- стили -->
   <link rel="stylesheet" href="css/main.css"/>
   <link rel="stylesheet" href="css/catalog.css"/>
 </head>
@@ -21,38 +19,28 @@
       <div class="header__inner">
         
         <!-- логотип -->
-        <a href="/" class="header__logo">ТехноАренда</a>
+        <a href="./index.html" class="header__logo">ТехноАренда</a>
         
-        <!-- поиск -->
-        <form class="header__search" action="#" method="GET">
-          <label class="header__search-label visually-hidden" for="search-input">Поиск по каталогу</label>
-          <span class="header__search-icon material-symbols-outlined" aria-hidden="true">search</span>
-          <input 
-            class="header__search-input" 
-            id="search-input" 
-            name="q" 
-            type="search" 
-            placeholder="Поиск техники..."
-            autocomplete="off"
-          />
-          <button class="header__search-clear" type="button" aria-label="Очистить поиск" hidden>
-            <span class="material-symbols-outlined" aria-hidden="true">close</span>
-          </button>
-        </form>
-        
-        <!-- кнопка входа -->
+        <!-- правая часть: кнопка кабинета + бургер для фильтров -->
         <div class="header__actions">
-          <a class="header__auth-btn btn btn--outline" href="login.html">
-            <span class="header__auth-icon material-symbols-outlined" aria-hidden="true">person</span>
-            <span class="header__auth-text">Личный кабинет</span>
+          
+          <!-- кнопка личного кабинета -->
+          <a class="header__auth-btn btn btn--outline" href="./login.html" aria-label="Личный кабинет">
+            <span class="material-symbols-outlined" aria-hidden="true">person</span>
+            <span class="header__auth-text">Кабинет</span>
           </a>
+          
+          <!-- бургер для мобильных фильтров (только мобильные) -->
+          <button class="header__filter-toggle" type="button" aria-label="Открыть фильтры" aria-expanded="false" aria-controls="mobile-filters">
+            <span class="material-symbols-outlined" aria-hidden="true">tune</span>
+          </button>
+          
         </div>
-        
       </div>
     </div>
   </header>
 
-  <!-- геро-секция каталога -->
+  <!-- ознокомительная секция -->
   <section class="catalog-hero">
     <div class="catalog-hero__container container">
       <h1 class="catalog-hero__title">Каталог техники</h1>
@@ -99,11 +87,10 @@
         
       </div>
       
-      <!-- раскладка: сайдбар + сетка -->
       <div class="catalog__layout">
         
-        <!-- сайдбар с фильтрами -->
-        <aside class="catalog-sidebar">
+        <!-- фильтры (десктоп) -->
+        <aside class="catalog-sidebar" id="desktop-filters">
           <div class="filters">
             
             <div class="filters__header">
@@ -159,7 +146,7 @@
           <article class="product-card" data-category="power-tools" data-price="1200" data-in-stock="true" data-name="перфоратор bosch gbh 2-28">
             <div class="product-card__media">
               <span class="product-card__badge product-card__badge--available">В наличии</span>
-              <img class="product-card__image" src="images/products/bosch-gbh2-28.png" alt="Перфоратор Bosch GBH 2-28" width="300" height="180" loading="lazy"/>
+              <img class="product-card__image" src="./images/products/bosch-gbh2-28.png" alt="Перфоратор Bosch GBH 2-28" width="300" height="180" loading="lazy"/>
             </div>
             <div class="product-card__content">
               <h3 class="product-card__title">Перфоратор Bosch GBH 2-28</h3>
@@ -179,7 +166,7 @@
           <article class="product-card" data-category="heavy" data-price="15000" data-in-stock="true" data-name="экскаватор caterpillar 301.5">
             <div class="product-card__media">
               <span class="product-card__badge product-card__badge--available">В наличии</span>
-              <img class="product-card__image" src="images/products/cat-301-5.png" alt="Экскаватор Caterpillar 301.5" width="300" height="180" loading="lazy"/>
+              <img class="product-card__image" src="./images/products/cat-301-5.png" alt="Экскаватор Caterpillar 301.5" width="300" height="180" loading="lazy"/>
             </div>
             <div class="product-card__content">
               <h3 class="product-card__title">Экскаватор Caterpillar 301.5</h3>
@@ -199,7 +186,7 @@
           <article class="product-card product-card--on-order" data-category="power-tools" data-price="2500" data-in-stock="false" data-name="генератор бензиновый honda eg 3600">
             <div class="product-card__media">
               <span class="product-card__badge product-card__badge--on-order">Под заказ</span>
-              <img class="product-card__image product-card__image--on-order" src="images/products/honda-eg3600.png" alt="Генератор бензиновый Honda EG 3600" width="300" height="180" loading="lazy"/>
+              <img class="product-card__image product-card__image--on-order" src="./images/products/honda-eg3600.png" alt="Генератор бензиновый Honda EG 3600" width="300" height="180" loading="lazy"/>
             </div>
             <div class="product-card__content">
               <h3 class="product-card__title">Генератор бензиновый Honda EG 3600</h3>
@@ -219,7 +206,7 @@
           <article class="product-card" data-category="garden" data-price="3500" data-in-stock="true" data-name="триммер профессиональный stihl fs 560">
             <div class="product-card__media">
               <span class="product-card__badge product-card__badge--available">В наличии</span>
-              <img class="product-card__image" src="images/products/stihl-fs560.jpg" alt="Триммер профессиональный Stihl FS 560" width="300" height="180" loading="lazy"/>
+              <img class="product-card__image" src="./images/products/stihl-fs560.jpg" alt="Триммер профессиональный Stihl FS 560" width="300" height="180" loading="lazy"/>
             </div>
             <div class="product-card__content">
               <h3 class="product-card__title">Триммер профессиональный Stihl FS 560</h3>
@@ -239,7 +226,7 @@
           <article class="product-card" data-category="heavy" data-price="8500" data-in-stock="true" data-name="погрузчик фронтальный amkodor 342c">
             <div class="product-card__media">
               <span class="product-card__badge product-card__badge--available">В наличии</span>
-              <img class="product-card__image" src="images/products/amkodor-342c.jpg" alt="Погрузчик фронтальный Amkodor 342C" width="300" height="180" loading="lazy"/>
+              <img class="product-card__image" src="./images/products/amkodor-342c.jpg" alt="Погрузчик фронтальный Amkodor 342C" width="300" height="180" loading="lazy"/>
             </div>
             <div class="product-card__content">
               <h3 class="product-card__title">Погрузчик фронтальный Amkodor 342C</h3>
@@ -259,7 +246,7 @@
           <article class="product-card product-card--on-order" data-category="power-tools" data-price="4200" data-in-stock="false" data-name="дрель ударная makita hp2071">
             <div class="product-card__media">
               <span class="product-card__badge product-card__badge--on-order">Под заказ</span>
-              <img class="product-card__image product-card__image--on-order" src="images/products/makita-hp2071.jpg" alt="Дрель ударная Makita HP2071" width="300" height="180" loading="lazy"/>
+              <img class="product-card__image product-card__image--on-order" src="./images/products/makita-hp2071.jpg" alt="Дрель ударная Makita HP2071" width="300" height="180" loading="lazy"/>
             </div>
             <div class="product-card__content">
               <h3 class="product-card__title">Дрель ударная Makita HP2071</h3>
@@ -278,6 +265,7 @@
         </div>
       </div>
       
+      <!-- пагинация -->
       <nav class="pagination" aria-label="Навигация по страницам каталога">
         <button class="pagination__btn pagination__btn--prev" type="button" aria-label="Предыдущая страница" disabled>
           <span class="material-symbols-outlined" aria-hidden="true">chevron_left</span>
@@ -292,8 +280,66 @@
     </div>
   </main>
 
+  <!-- модальное окно: фильтры (мобильные) -->
+  <dialog class="modal modal--filters" id="mobile-filters" aria-labelledby="filters-modal-title">
+    <div class="modal__overlay" data-modal-close></div>
+    <div class="modal__content">
+      
+      <header class="modal__header">
+        <h3 class="modal__title" id="filters-modal-title">Фильтры</h3>
+        <button class="modal__close" type="button" data-modal-close aria-label="Закрыть">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </header>
+      
+      <div class="modal__body">
+        <div class="filters">
+          
+          <fieldset class="filters__group">
+            <legend class="filters__group-title">Категории</legend>
+            <label class="filter-option">
+              <input class="filter-option__input" type="checkbox" name="category" value="heavy" checked/>
+              <span class="filter-option__label">Спецтехника</span>
+            </label>
+            <label class="filter-option">
+              <input class="filter-option__input" type="checkbox" name="category" value="power-tools"/>
+              <span class="filter-option__label">Электроинструмент</span>
+            </label>
+            <label class="filter-option">
+              <input class="filter-option__input" type="checkbox" name="category" value="garden"/>
+              <span class="filter-option__label">Садовая техника</span>
+            </label>
+          </fieldset>
+          
+          <fieldset class="filters__group">
+            <legend class="filters__group-title">Цена (₽ / сутки)</legend>
+            <div class="filters__price-inputs">
+              <input class="filters__price-input" type="number" name="price_min" placeholder="От" min="0" value="1000"/>
+              <span class="filters__price-separator">—</span>
+              <input class="filters__price-input" type="number" name="price_max" placeholder="До" min="0" value="20000"/>
+            </div>
+          </fieldset>
+          
+          <fieldset class="filters__group">
+            <label class="filter-option filter-option--switch">
+              <input class="filter-option__input" type="checkbox" name="in_stock" checked/>
+              <span class="filter-option__label">Только в наличии</span>
+            </label>
+          </fieldset>
+          
+        </div>
+      </div>
+      
+      <footer class="modal__footer">
+        <button class="modal__btn modal__btn--ghost" type="button" data-modal-close>Отмена</button>
+        <button class="modal__btn modal__btn--primary" type="button" data-modal-apply>Показать результаты</button>
+      </footer>
+      
+    </div>
+  </dialog>
+
   <!-- модальное окно: требуется авторизация -->
-  <dialog class="modal" id="auth-modal" aria-labelledby="auth-modal-title">
+  <dialog class="modal modal--auth" id="auth-modal" aria-labelledby="auth-modal-title">
     <div class="modal__overlay" data-modal-close></div>
     <div class="modal__content modal__content--centered">
       <header class="modal__header">
@@ -307,12 +353,12 @@
       </div>
       <footer class="modal__footer">
         <button class="modal__btn modal__btn--ghost" type="button" data-modal-close>Отмена</button>
-        <a class="modal__btn modal__btn--primary" href="register.html">Зарегистрироваться</a>
+        <a class="modal__btn modal__btn--primary" href="./register.html">Зарегистрироваться</a>
       </footer>
     </div>
   </dialog>
 
-  <!-- футер -->
+  <!-- подвал -->
   <footer class="footer">
     <div class="footer__container container">
       <div class="footer__grid">
@@ -323,9 +369,9 @@
         <nav class="footer__nav">
           <h4 class="footer__nav-title">Компания</h4>
           <ul class="footer__nav-list">
-            <li><a class="footer__nav-link" href="catalog.html">Каталог</a></li>
-            <li><a class="footer__nav-link" href="404.html">О нас</a></li>
-            <li><a class="footer__nav-link" href="404.html">Поддержка</a></li>
+            <li><a class="footer__nav-link" href="./catalog.html">Каталог</a></li>
+            <li><a class="footer__nav-link" href="./404.html">О нас</a></li>
+            <li><a class="footer__nav-link" href="./404.html">Поддержка</a></li>
           </ul>
         </nav>
         <div class="footer__contacts">
@@ -345,14 +391,14 @@
       <div class="footer__bottom">
         <p class="footer__copyright">© 2026 ТехноАренда. Все права защищены.</p>
         <div class="footer__legal">
-          <a class="footer__legal-link" href="404.html">Политика конфиденциальности</a>
-          <a class="footer__legal-link" href="404.html">Условия использования</a>
+          <a class="footer__legal-link" href="./404.html">Политика конфиденциальности</a>
+          <a class="footer__legal-link" href="./404.html">Условия использования</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <script src="js/catalog.js"></script>
+  <script src="./js/catalog.js"></script>
   
 </body>
 </html>
