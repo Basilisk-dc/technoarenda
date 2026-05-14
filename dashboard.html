@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html class="page" lang="ru">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Личный кабинет — ТехноАренда</title>
+  
+  <!-- шрифты и иконки -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  
+  <!-- стили -->
+  <link rel="stylesheet" href="css/main.css"/>
+  <link rel="stylesheet" href="css/dashboard.css"/>
+</head>
+<body class="page__body">
+
+  <!-- шапка -->
+  <header class="header header--dashboard">
+    <div class="header__container container">
+      <div class="header__inner">
+        
+        <!-- логотип -->
+        <a href="/" class="header__logo">ТехноАренда</a>
+        
+        <!-- правая часть -->
+        <div class="header__actions">
+          
+          <!-- кнопка: сдать в аренду → 404 -->
+          <a class="header__rent-btn btn btn--primary" href="404.html">
+            <span class="material-symbols-outlined" aria-hidden="true">add</span>
+            <span class="header__rent-text">Сдать в аренду</span>
+          </a>
+          
+          <!-- профиль: выпадающее меню -->
+          <div class="header__profile">
+            <button class="header__profile-toggle" type="button" aria-expanded="false" aria-controls="profile-menu">
+              <img class="header__profile-avatar" src="images/avatars/user_icon.png" alt="Аватар пользователя" width="36" height="36"/>
+              <span class="header__profile-name">Иван И.</span>
+              <span class="material-symbols-outlined header__profile-arrow" aria-hidden="true">expand_more</span>
+            </button>
+            
+            <div class="header__profile-menu" id="profile-menu" hidden>
+              <a class="header__profile-link" href="#profile-section">
+                <span class="material-symbols-outlined" aria-hidden="true">person</span>
+                Профиль
+              </a>
+              <a class="header__profile-link" href="404.html">
+                <span class="material-symbols-outlined" aria-hidden="true">settings</span>
+                Настройки
+              </a>
+              <hr class="header__profile-divider"/>
+              <a class="header__profile-link header__profile-link--danger" href="login.html">
+                <span class="material-symbols-outlined" aria-hidden="true">logout</span>
+                Выйти
+              </a>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- макет: сайдбар + контент -->
+  <div class="dashboard__layout">
+    
+    <!-- сайдбар навигации (десктоп) -->
+    <aside class="dashboard-sidebar">
+      <nav class="dashboard-nav">
+        <ul class="dashboard-nav__list">
+          <li>
+            <a class="dashboard-nav__link dashboard-nav__link--active" href="#profile-section" data-section="profile">
+              <span class="material-symbols-outlined dashboard-nav__icon" aria-hidden="true">person</span>
+              <span class="dashboard-nav__text">Профиль</span>
+            </a>
+          </li>
+          <li>
+            <a class="dashboard-nav__link" href="#rents-section" data-section="rents">
+              <span class="material-symbols-outlined dashboard-nav__icon" aria-hidden="true">shopping_cart</span>
+              <span class="dashboard-nav__text">Мои аренды</span>
+            </a>
+          </li>
+          <li>
+            <a class="dashboard-nav__link" href="#listings-section" data-section="listings">
+              <span class="material-symbols-outlined dashboard-nav__icon" aria-hidden="true">list_alt</span>
+              <span class="dashboard-nav__text">Мои объявления</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+      
+      <div class="dashboard-sidebar__footer">
+        <a class="dashboard-sidebar__logout" href="login.html">
+          <span class="material-symbols-outlined" aria-hidden="true">logout</span>
+          Выйти
+        </a>
+      </div>
+    </aside>
+
+    <!-- мобильная навигация (только мобильные) -->
+    <nav class="dashboard-mobile-nav">
+      <button class="dashboard-mobile-nav__btn dashboard-mobile-nav__btn--active" type="button" data-section="profile">Профиль</button>
+      <button class="dashboard-mobile-nav__btn" type="button" data-section="rents">Мои аренды</button>
+      <button class="dashboard-mobile-nav__btn" type="button" data-section="listings">Мои объявления</button>
+    </nav>
+
+    <!-- основной контент -->
+    <main class="dashboard__content">
+      
+      <!-- секция: профиль -->
+      <section class="dashboard-section dashboard-section--profile" id="profile-section">
+        <div class="profile-card">
+          <div class="profile-card__avatar-wrapper">
+            <img class="profile-card__avatar" src="images/avatars/user_icon.png" alt="Иванов Иван Иванович" width="128" height="128"/>
+          </div>
+          <div class="profile-card__info">
+            <h1 class="profile-card__title">Личный кабинет</h1>
+            <p class="profile-card__name">Иванов Иван Иванович</p>
+            <div class="profile-card__contacts">
+              <span class="profile-card__contact">
+                <span class="material-symbols-outlined" aria-hidden="true">mail</span>
+                ivan.ivanov@example.com
+              </span>
+              <span class="profile-card__contact">
+                <span class="material-symbols-outlined" aria-hidden="true">phone</span>
+                +7 (999) 123-45-67
+              </span>
+            </div>
+          </div>
+          <div class="profile-card__actions">
+            <!-- кнопка: редактировать профиль → 404 -->
+            <a class="profile-card__edit-btn btn btn--outline" href="404.html">
+              Редактировать профиль
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- секция: мои аренды -->
+      <section class="dashboard-section" id="rents-section">
+        <div class="section-header">
+          <h2 class="section-header__title">Мои аренды</h2>
+          <!-- ссылка: все аренды → 404 -->
+          <a class="section-header__link" href="404.html">
+            Все аренды
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+        
+        <div class="rents-list">
+          
+          <article class="rent-card rent-card--active">
+            <div class="rent-card__media">
+              <img class="rent-card__image" src="images/products/jcb-3cx.png" alt="Экскаватор-погрузчик JCB 3CX" width="48" height="48"/>
+            </div>
+            <div class="rent-card__content">
+              <h3 class="rent-card__title">Экскаватор-погрузчик JCB 3CX</h3>
+              <p class="rent-card__period">
+                <span class="material-symbols-outlined" aria-hidden="true">calendar_today</span>
+                12.05 — 14.05
+              </p>
+            </div>
+            <div class="rent-card__footer">
+              <span class="rent-card__price">45 000 ₽</span>
+              <span class="rent-card__status rent-card__status--active">Активна</span>
+            </div>
+          </article>
+          
+          <article class="rent-card">
+            <div class="rent-card__media">
+              <img class="rent-card__image" src="images/products/generator-100kw.png" alt="Дизельный генератор 100 кВт" width="48" height="48"/>
+            </div>
+            <div class="rent-card__content">
+              <h3 class="rent-card__title">Дизельный генератор 100 кВт</h3>
+              <p class="rent-card__period">
+                <span class="material-symbols-outlined" aria-hidden="true">calendar_today</span>
+                01.05 — 05.05
+              </p>
+            </div>
+            <div class="rent-card__footer">
+              <span class="rent-card__price">20 000 ₽</span>
+              <span class="rent-card__status">Завершена</span>
+            </div>
+          </article>
+          
+        </div>
+      </section>
+
+      <!-- секция: мои объявления -->
+      <section class="dashboard-section" id="listings-section">
+        <div class="section-header">
+          <h2 class="section-header__title">Мои объявления</h2>
+          <!-- кнопка: добавить → 404 -->
+          <a class="section-header__btn btn btn--accent" href="404.html">
+            <span class="material-symbols-outlined" aria-hidden="true">add</span>
+            Добавить
+          </a>
+        </div>
+        
+        <div class="listings-grid">
+          
+          <article class="listing-card listing-card--published">
+            <div class="listing-card__media">
+              <img class="listing-card__image" src="images/products/crane-25t.png" alt="Автокран Ивановец 25т" width="96" height="96"/>
+            </div>
+            <div class="listing-card__content">
+              <h3 class="listing-card__title">Автокран Ивановец 25т</h3>
+              <p class="listing-card__id">ID: 948271</p>
+              <p class="listing-card__price">15 000 ₽ / смена</p>
+            </div>
+            <div class="listing-card__footer">
+              <span class="listing-card__status listing-card__status--published">Опубликовано</span>
+              <div class="listing-card__actions">
+                <button class="listing-card__action-btn" type="button" aria-label="Редактировать">
+                  <span class="material-symbols-outlined" aria-hidden="true">edit</span>
+                </button>
+                <button class="listing-card__action-btn listing-card__action-btn--danger" type="button" aria-label="Удалить">
+                  <span class="material-symbols-outlined" aria-hidden="true">delete</span>
+                </button>
+              </div>
+            </div>
+          </article>
+          
+          <article class="listing-card listing-card--moderation">
+            <div class="listing-card__media">
+              <img class="listing-card__image" src="images/products/concrete-pump.png" alt="Бетононасос 32м" width="96" height="96"/>
+            </div>
+            <div class="listing-card__content">
+              <h3 class="listing-card__title">Бетононасос 32м</h3>
+              <p class="listing-card__id">ID: 948272</p>
+              <p class="listing-card__price">25 000 ₽ / смена</p>
+            </div>
+            <div class="listing-card__footer">
+              <span class="listing-card__status listing-card__status--moderation">На модерации</span>
+              <div class="listing-card__actions">
+                <button class="listing-card__action-btn" type="button" aria-label="Редактировать">
+                  <span class="material-symbols-outlined" aria-hidden="true">edit</span>
+                </button>
+                <button class="listing-card__action-btn listing-card__action-btn--danger" type="button" aria-label="Удалить">
+                  <span class="material-symbols-outlined" aria-hidden="true">delete</span>
+                </button>
+              </div>
+            </div>
+          </article>
+          
+        </div>
+      </section>
+      
+    </main>
+  </div>
+
+  <!-- скрипты -->
+  <script src="js/dashboard.js"></script>
+  
+</body>
+</html>

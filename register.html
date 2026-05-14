@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html class="page" lang="ru">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Регистрация — ТехноАренда</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  
+  <link rel="stylesheet" href="css/main.css"/>
+  <link rel="stylesheet" href="css/auth.css"/>
+</head>
+<body class="page__body auth__page">
+
+  <!-- шапка -->
+  <header class="auth-header">
+    <div class="auth-header__container container">
+      <div class="auth-header__wrapper">
+        <a href="/" class="auth-header__logo">ТехноАренда</a>
+        <a class="auth-header__back-link" href="/">
+          <span class="material-symbols-outlined auth-header__back-icon" aria-hidden="true">arrow_back</span>
+          <span class="auth-header__back-text">Вернуться на главную</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- основной контент -->
+  <main class="auth__main">
+    <div class="auth__container container">
+      
+      <!-- карточка регистрации -->
+      <div class="auth-card auth-card--register">
+        
+        <!-- заголовки -->
+        <div class="auth-card__header">
+          <h1 class="auth-card__title">Регистрация</h1>
+          <p class="auth-card__subtitle">Создайте аккаунт для аренды техники</p>
+        </div>
+
+        <!-- форма -->
+        <form class="auth-form auth-form--register" action="#" method="POST" novalidate>
+          
+          <!-- поле: ФИО -->
+          <div class="auth-form__field">
+            <label class="auth-form__label" for="register-name">ФИО</label>
+            <input 
+              class="auth-form__input" 
+              id="register-name" 
+              name="name" 
+              type="text" 
+              placeholder="Иванов Иван Иванович"
+              autocomplete="name"
+              required
+              pattern="[\u0400-\u04FF\s\-]{3,}"
+              title="Введите имя на русском языке (минимум 3 символа)"
+            />
+            <span class="auth-form__error" id="name-error" hidden>Введите корректное ФИО</span>
+          </div>
+
+          <!-- поле: Email -->
+          <div class="auth-form__field">
+            <label class="auth-form__label" for="register-email">Email</label>
+            <input 
+              class="auth-form__input" 
+              id="register-email" 
+              name="email" 
+              type="email" 
+              placeholder="ivan@example.com"
+              autocomplete="email"
+              required
+            />
+            <span class="auth-form__error" id="email-error" hidden>Введите корректный email</span>
+          </div>
+
+          <!-- поле: Пароль -->
+          <div class="auth-form__field">
+            <label class="auth-form__label" for="register-password">Пароль</label>
+            <div class="auth-form__input-wrapper">
+              <input 
+                class="auth-form__input auth-form__input--password" 
+                id="register-password" 
+                name="password" 
+                type="password" 
+                placeholder="••••••••"
+                autocomplete="new-password"
+                required
+                minlength="8"
+              />
+              <button 
+                class="auth-form__toggle" 
+                type="button" 
+                aria-label="Показать пароль"
+                data-toggle-password
+                data-target="register-password"
+              >
+                <span class="material-symbols-outlined auth-form__toggle-icon" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+            
+            <!-- индикатор надёжности -->
+            <div class="auth-form__password-strength" aria-hidden="true">
+              <div class="auth-form__strength-bar" data-level="1"></div>
+              <div class="auth-form__strength-bar" data-level="2"></div>
+              <div class="auth-form__strength-bar" data-level="3"></div>
+              <div class="auth-form__strength-bar" data-level="4"></div>
+            </div>
+            <span class="auth-form__strength-label" id="password-strength-text">Введите пароль</span>
+          </div>
+
+          <!-- поле: Подтверждение пароля -->
+          <div class="auth-form__field">
+            <label class="auth-form__label" for="register-confirm">Подтверждение пароля</label>
+            <div class="auth-form__input-wrapper">
+              <input 
+                class="auth-form__input auth-form__input--password" 
+                id="register-confirm" 
+                name="confirm_password" 
+                type="password" 
+                placeholder="••••••••"
+                autocomplete="new-password"
+                required
+              />
+              <button 
+                class="auth-form__toggle" 
+                type="button" 
+                aria-label="Показать пароль"
+                data-toggle-password
+                data-target="register-confirm"
+              >
+                <span class="material-symbols-outlined auth-form__toggle-icon" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+            <span class="auth-form__error" id="password-match-error" hidden>Пароли не совпадают</span>
+          </div>
+
+          <!-- чекбокс согласия -->
+          <div class="auth-form__field auth-form__field--checkbox">
+            <input 
+              class="auth-form__checkbox" 
+              id="register-terms" 
+              name="terms" 
+              type="checkbox"
+              required
+            />
+            <label class="auth-form__checkbox-label" for="register-terms">
+              Я согласен на обработку персональных данных в соответствии с 
+              <a class="auth-form__policy-link" href="404.html" target="_blank">политикой конфиденциальности</a>.
+            </label>
+            <span class="auth-form__error" id="terms-error" hidden>Необходимо принять условия</span>
+          </div>
+
+          <!-- кнопка отправки -->
+          <button class="auth-form__submit btn btn--secondary" type="submit">
+            Зарегистрироваться
+          </button>
+
+        </form>
+
+        <!-- ссылка на вход -->
+        <div class="auth-card__footer">
+          <p class="auth-card__footer-text">
+            Уже есть аккаунт? 
+            <a class="auth-card__login-link" href="login.html">Войти</a>
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <script src="js/auth.js"></script>
+  
+</body>
+</html>

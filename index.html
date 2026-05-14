@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html class="page__html page__html--light" lang="ru">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>ТехноАренда | Профессиональная техника</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  
+  <link rel="stylesheet" href="css/main.css"/>
+</head>
+<body class="page__body">
+
+  <!-- шапка сайта -->
+  <header class="header">
+    <div class="header__container container">
+      <div class="header__wrapper">
+        
+        <!-- логотип и навигация -->
+        <div class="header__brand">
+          <a href="/" class="header__logo">ТехноАренда</a>
+          
+          <!-- десктоп-меню -->
+          <nav class="header__nav nav">
+            <a class="nav__link" href="#categories">Категории</a>
+            <a class="nav__link" href="#about">О нас</a>
+            <a class="nav__link" href="#benefits">Поддержка</a>
+          </nav>
+          
+          <!-- бургер-кнопка -->
+          <button class="header__burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+            <span class="header__burger-icon"></span>
+          </button>
+        </div>
+
+        <!-- кнопки авторизации  -->
+        <div class="header__actions">
+          <a class="btn btn--ghost" href="login.html">Войти</a>
+          <a class="btn btn--primary" href="dashboard.html">Личный кабинет</a>
+        </div>
+
+      </div>
+    </div>
+    
+    <!-- мобильное меню  -->
+    <div class="header__mobile-menu" id="mobile-menu" hidden>
+      <nav class="header__mobile-nav">
+        <a class="header__mobile-link" href="#categories">Категории</a>
+        <a class="header__mobile-link" href="#about">О нас</a>
+        <a class="header__mobile-link" href="#benefits">Поддержка</a>
+        <hr class="header__mobile-divider"/>
+        <a class="header__mobile-link" href="login.html">Войти</a>
+        <a class="header__mobile-link header__mobile-link--primary" href="dashboard.html">Личный кабинет</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    
+    <!-- главный баннер -->
+    <section class="hero" id="hero">
+      <div class="hero__container container">
+        <div class="hero__grid">
+          
+          <div class="hero__content">
+            <h1 class="hero__title">Профессиональная техника — в один клик</h1>
+            <p class="hero__subtitle">Надежный маркетплейс для аренды спецтехники и электроинструмента. Проверенное оборудование с полной страховкой и доставкой до объекта.</p>
+            <div class="hero__actions">
+              <a class="btn btn--accent" href="catalog.html">Арендовать технику</a>
+              <a class="btn btn--outline" href="404.html">Узнать больше</a>
+            </div>
+          </div>
+
+          <div class="hero__media">
+            <div class="hero__image-wrapper">
+              <img 
+                class="hero__image" 
+                src="images/content/hero-tool.png" 
+                alt="Профессиональный электроинструмент"
+                width="400" 
+                height="400"
+                loading="lazy"
+              />
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- бар доверия: логотипы брендов -->
+    <section class="trust-bar" id="trust">
+      <div class="trust-bar__container container">
+        <div class="trust-bar__logos">
+          <img class="trust-bar__logo" src="images/logos/bosch.svg" alt="Bosch" width="120" height="40" loading="lazy"/>
+          <img class="trust-bar__logo" src="images/logos/makita.svg" alt="Makita" width="120" height="40" loading="lazy"/>
+          <img class="trust-bar__logo" src="images/logos/hilti.svg" alt="Hilti" width="120" height="40" loading="lazy"/>
+          <img class="trust-bar__logo" src="images/logos/cat.svg" alt="Caterpillar" width="120" height="40" loading="lazy"/>
+          <img class="trust-bar__logo" src="images/logos/dewalt.svg" alt="DeWalt" width="120" height="40" loading="lazy"/>
+        </div>
+      </div>
+    </section>
+
+    <!-- категории: сетка карточек -->
+    <section class="categories" id="categories">
+      <div class="categories__container container">
+        <h2 class="section-title">Категории</h2>
+        
+        <div class="categories__grid">
+          
+          <!-- карточка: спецтехника -->
+          <article class="category-card category-card--large">
+            <a href="catalog.html" class="category-card__link-wrapper">
+              <img 
+                class="category-card__image" 
+                src="images/content/category-heavy.png" 
+                alt="Спецтехника на строительной площадке"
+                width="800" 
+                height="400"
+                loading="lazy"
+              />
+              <div class="category-card__content">
+                <h3 class="category-card__title">Спецтехника</h3>
+                <p class="category-card__description">Экскаваторы, погрузчики и промышленные краны.</p>
+                <span class="category-card__link" aria-hidden="true">
+                  <span class="material-symbols-outlined">arrow_forward</span>
+                </span>
+              </div>
+            </a>
+          </article>
+
+          <!-- карточка: электроинструмент -->
+          <article class="category-card">
+            <a href="catalog.html" class="category-card__link-wrapper">
+              <img 
+                class="category-card__image" 
+                src="images/content/category-tools.jpg" 
+                alt="Набор профессионального электроинструмента"
+                width="400" 
+                height="400"
+                loading="lazy"
+              />
+              <div class="category-card__content">
+                <h3 class="category-card__title">Электроинструмент</h3>
+                <span class="category-card__link" aria-hidden="true">
+                  <span class="material-symbols-outlined">arrow_forward</span>
+                </span>
+              </div>
+            </a>
+          </article>
+
+          <!-- карточка: садовая техника -->
+          <article class="category-card">
+            <a href="catalog.html" class="category-card__link-wrapper">
+              <img 
+                class="category-card__image" 
+                src="images/content/category-garden.jpg" 
+                alt="Профессиональная садовая техника"
+                width="400" 
+                height="400"
+                loading="lazy"
+              />
+              <div class="category-card__content">
+                <h3 class="category-card__title">Садовая техника</h3>
+                <span class="category-card__link" aria-hidden="true">
+                  <span class="material-symbols-outlined">arrow_forward</span>
+                </span>
+              </div>
+            </a>
+          </article>
+
+          <!-- карточка: клининг -->
+          <article class="category-card category-card--wide">
+            <a href="catalog.html" class="category-card__link-wrapper">
+              <img 
+                class="category-card__image" 
+                src="images/content/category-cleaning.jpg" 
+                alt="Промышленное клининговое оборудование"
+                width="800" 
+                height="400"
+                loading="lazy"
+              />
+              <div class="category-card__content">
+                <h3 class="category-card__title">Клининг и бытовое оборудование</h3>
+                <span class="category-card__link" aria-hidden="true">
+                  <span class="material-symbols-outlined">arrow_forward</span>
+                </span>
+              </div>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- преимущества сервиса -->
+    <section class="benefits" id="benefits">
+      <div class="benefits__container container">
+        <div class="benefits__grid">
+
+          <div class="benefit-item">
+            <div class="benefit-item__icon">
+              <span class="material-symbols-outlined" aria-hidden="true">local_shipping</span>
+            </div>
+            <div class="benefit-item__content">
+              <h4 class="benefit-item__title">Быстрая доставка</h4>
+              <p class="benefit-item__text">Доставка от двери до двери для оборудования любых размеров в течение 24 часов.</p>
+            </div>
+          </div>
+
+          <div class="benefit-item">
+            <div class="benefit-item__icon">
+              <span class="material-symbols-outlined" aria-hidden="true">shield_with_heart</span>
+            </div>
+            <div class="benefit-item__content">
+              <h4 class="benefit-item__title">Полная страховка</h4>
+              <p class="benefit-item__text">Защита от поломок и кражи включена в каждую аренду.</p>
+            </div>
+          </div>
+
+          <div class="benefit-item">
+            <div class="benefit-item__icon">
+              <span class="material-symbols-outlined" aria-hidden="true">support_agent</span>
+            </div>
+            <div class="benefit-item__content">
+              <h4 class="benefit-item__title">Поддержка 24/7</h4>
+              <p class="benefit-item__text">Техническая помощь и срочный ремонт на вашем объекте.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- о нас -->
+    <section class="about" id="about">
+      <div class="about__container container">
+        <div class="about__grid">
+          <div class="about__media">
+            <img 
+              class="about__image" 
+              src="images/content/about-warehouse.jpg" 
+              alt="Склад промышленного оборудования ТехноАренда"
+              width="600" 
+              height="450"
+              loading="lazy"
+            />
+          </div>
+          <div class="about__content">
+            <h2 class="about__title">Развиваем ваш бизнес вместе</h2>
+            <p class="about__text">
+              ТехноАренда — это современная платформа, объединяющая владельцев техники и арендаторов. Мы берем на себя проверку исправности, логистику и страхование, чтобы вы могли сосредоточиться на главном — вашей работе.
+            </p>
+            <a href="404.html" class="about__link">
+              Наша история
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- отзывы -->
+    <section class="testimonials" id="testimonials">
+      <div class="testimonials__container container">
+        <div class="testimonials__header">
+          <h2 class="section-title section-title--light">Нам доверяют профессионалы</h2>
+          <p class="testimonials__subtitle">Более 5 000 подрядчиков полагаются на ТехноАренду каждый месяц.</p>
+        </div>
+
+        <div class="testimonials__grid">
+          
+          <!-- отзыв 1 -->
+          <blockquote class="testimonial-card">
+            <div class="testimonial-card__author">
+              <img 
+                class="testimonial-card__avatar" 
+                src="images/avatars/user_icon.png" 
+                alt="Давид Д."
+                width="48" 
+                height="48"
+                loading="lazy"
+              />
+              <div>
+                <cite class="testimonial-card__name">
+                  Давид
+                  <span class="material-symbols-outlined testimonial-card__verified" aria-label="Подтверждённый пользователь" aria-hidden="true">verified</span>
+                </cite>
+                <p class="testimonial-card__role">Руководитель стройплощадки, СтройКорп</p>
+              </div>
+            </div>
+            <div class="testimonial-card__rating" aria-label="5 звёзд">
+              <span class="material-symbols-outlined testimonial-card__star" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined testimonial-card__star" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined testimonial-card__star" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined testimonial-card__star" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined testimonial-card__star" aria-hidden="true">star</span>
+            </div>
+            <p class="testimonial-card__text">«Логистика безупречна. Нам нужен был 5-тонный экскаватор на объекте в течение 12 часов, и ТехноАренда доставила идеально обслуженную технику точно в срок. Это спасло график нашего проекта.»</p>
+          </blockquote>
+
+          <!-- отзыв 2  -->
+          <blockquote class="testimonial-card">
+            <div class="testimonial-card__author">
+              <img 
+                class="testimonial-card__avatar" 
+                src="images/avatars/user_icon.png" 
+                alt="Анна К."
+                width="48" 
+                height="48"
+                loading="lazy"
+              />
+              <div>
+                <cite class="testimonial-card__name">
+                  Анна К.
+                  <span class="material-symbols-outlined testimonial-card__verified" aria-label="Подтверждённый пользователь" aria-hidden="true">verified</span>
+                </cite>
+                <p class="testimonial-card__role">Частный мастер, РемонтПро</p>
+              </div>
+            </div>
+            <div class="testimonial-card__rating" aria-label="5 звёзд">
+              <span class="material-symbols-outlined testimonial-card__star" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined testimonial-card__star" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined testimonial-card__star" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined testimonial-card__star" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined testimonial-card__star" aria-hidden="true">star</span>
+            </div>
+            <p class="testimonial-card__text">«Пользуюсь ТехноАрендой уже полгода. Всегда находят нужный инструмент под мои задачи. Особенно радует, что можно вернуть технику досрочно и получить перерасчёт.»</p>
+          </blockquote>
+
+          <!-- отзыв 3 -->
+          <blockquote class="testimonial-card">
+            <div class="testimonial-card__author">
+              <img 
+                class="testimonial-card__avatar" 
+                src="images/avatars/user_icon.png" 
+                alt="Михаил П."
+                width="48" 
+                height="48"
+                loading="lazy"
+              />
+              <div>
+                <cite class="testimonial-card__name">
+                  Михаил П.
+                  <span class="material-symbols-outlined testimonial-card__verified" aria-label="Подтверждённый пользователь" aria-hidden="true">verified</span>
+                </cite>
+                <p class="testimonial-card__role">Владелец фермы, АгроХолдинг</p>
+              </div>
+            </div>
+            <div class="testimonial-card__rating" aria-label="4 звезды">
+              <span class="material-symbols-outlined testimonial-card__star" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined testimonial-card__star" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined testimonial-card__star" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined testimonial-card__star" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined testimonial-card__star" aria-hidden="true" style="font-variation-settings: 'fill' 0;">star</span>
+            </div>
+            <p class="testimonial-card__text">«Заказывал садовую технику для сезонных работ. Всё приехало вовремя, в идеальном состоянии. Единственное — хотелось бы больше вариантов доставки в отдалённые районы.»</p>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- призыв к действию -->
+    <section class="cta" id="cta">
+      <div class="cta__container container">
+        <div class="cta__content">
+          <h2 class="cta__title">Готовы масштабировать свой бизнес?</h2>
+          <p class="cta__subtitle">Присоединяйтесь к тысячам профессионалов и получите доступ к высококачественному оборудованию с промышленной точностью.</p>
+          <div class="cta__actions">
+            <a class="btn btn--light" href="catalog.html">Арендовать сейчас</a>
+            <a class="btn btn--outline btn--outline--light" href="404.html">Связаться с отделом продаж</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- подвал -->
+  <footer class="footer">
+    <div class="footer__container container">
+      <div class="footer__grid">
+        
+        <div class="footer__brand">
+          <span class="footer__logo">ТехноАренда</span>
+          <p class="footer__tagline">Предоставляем профессиональные решения по аренде оборудования для тяжелой промышленности, строительства и специализированных проектов.</p>
+        </div>
+
+        <nav class="footer__nav">
+          <h4 class="footer__nav-title">Компания</h4>
+          <ul class="footer__nav-list">
+            <li><a class="footer__nav-link" href="catalog.html">Каталог</a></li>
+            <li><a class="footer__nav-link" href="#about">О нас</a></li>
+            <li><a class="footer__nav-link" href="#benefits">Поддержка</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__contacts">
+          <h4 class="footer__nav-title">Контакты</h4>
+          <ul class="footer__contacts-list">
+            <li class="footer__contact-item">
+              <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+              <span>Благовещенск, ул. Чайковского, д. 16</span>
+            </li>
+            <li class="footer__contact-item">
+              <span class="material-symbols-outlined" aria-hidden="true">phone</span>
+              <span>+7 (555) 123-4567</span>
+            </li>
+            <li class="footer__contact-item">
+              <span class="material-symbols-outlined" aria-hidden="true">mail</span>
+              <span>support@technoarenda.ru</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">© 2026 ТехноАренда. Все права защищены.</p>
+        <div class="footer__legal">
+          <a class="footer__legal-link" href="404.html">Политика конфиденциальности</a>
+          <a class="footer__legal-link" href="404.html">Условия использования</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  
+</body>
+</html>

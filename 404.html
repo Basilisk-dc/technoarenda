@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html class="page" lang="ru">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>404 — Страница не найдена | ТехноАренда</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  
+  <link rel="stylesheet" href="css/main.css"/>
+  <link rel="stylesheet" href="css/auth.css"/>
+  <link rel="stylesheet" href="css/error.css"/>
+</head>
+<body class="page__body error__page">
+
+  <!-- хедер -->
+  <header class="error-header">
+    <div class="error-header__container container">
+      <div class="error-header__inner">
+        
+        <!-- логотип -->
+        <a href="/" class="error-header__logo">ТехноАренда</a>
+        
+        <!-- ссылка на главную -->
+        <a class="error-header__home-link" href="/">
+          <span class="error-header__home-text">На главную</span>
+        </a>
+        
+      </div>
+    </div>
+  </header>
+
+  <!-- основной контент -->
+  <main class="error__main">
+    <div class="error__container container">
+      
+      <!-- карточка ошибки -->
+      <div class="error-card">
+        
+        <!-- градиентный номер ошибки с подложкой -->
+        <div class="error-card__code-wrapper">
+          <h1 class="error-card__code">404</h1>
+        </div>
+        
+        <!-- заголовок -->
+        <h2 class="error-card__title">Страница не найдена</h2>
+        
+        <!-- описание -->
+        <p class="error-card__description">
+          Похоже, этот инструмент взяли в аренду раньше вас или такой страницы не существует. 
+          Проверьте адрес или вернитесь на главную.
+        </p>
+        
+        <!-- кнопка возврата -->
+        <a class="error-card__btn btn btn--accent" href="/">
+          <span class="material-symbols-outlined error-card__btn-icon" aria-hidden="true">arrow_back</span>
+          Вернуться на главную
+        </a>
+        
+      </div>
+      
+    </div>
+  </main>
+
+  <!-- футер -->
+  <footer class="error-footer">
+    <div class="error-footer__container container">
+      <p class="error-footer__copyright">© 2026 ТехноАренда. Все права защищены.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

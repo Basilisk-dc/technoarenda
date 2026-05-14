@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html class="page" lang="ru">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Вход в аккаунт — ТехноАренда</title>
+  
+  <!-- шрифты и иконки -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  
+  <!-- стили -->
+  <link rel="stylesheet" href="css/main.css"/>
+  <link rel="stylesheet" href="css/auth.css"/>
+</head>
+<body class="page__body auth__page">
+
+  <!-- шапка -->
+  <header class="auth-header">
+    <div class="auth-header__container container">
+      <div class="auth-header__wrapper">
+        <a href="/" class="auth-header__logo">ТехноАренда</a>
+        <a class="auth-header__back-link" href="/">
+          <span class="material-symbols-outlined auth-header__back-icon" aria-hidden="true">arrow_back</span>
+          <span class="auth-header__back-text">Вернуться на главную</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- основной контент -->
+  <main class="auth__main">
+    <div class="auth__container container">
+      
+      <!-- карточка входа -->
+      <div class="auth-card">
+        
+        <!-- заголовки -->
+        <div class="auth-card__header">
+          <h1 class="auth-card__title">Вход в аккаунт</h1>
+          <p class="auth-card__subtitle">Войдите, чтобы управлять арендой</p>
+        </div>
+
+        <!-- форма -->
+        <form class="auth-form" action="#" method="POST" novalidate>
+          
+          <!-- поле: Email -->
+          <div class="auth-form__field">
+            <label class="auth-form__label" for="login-email">Email</label>
+            <div class="auth-form__input-wrapper">
+              <span class="auth-form__icon material-symbols-outlined" aria-hidden="true">mail</span>
+              <input 
+                class="auth-form__input" 
+                id="login-email" 
+                name="email" 
+                type="email" 
+                placeholder="user@example.com"
+                autocomplete="email"
+                required
+              />
+            </div>
+            <span class="auth-form__error" id="login-email-error" hidden>Введите корректный email</span>
+          </div>
+
+          <!-- поле: Пароль -->
+          <div class="auth-form__field">
+            <label class="auth-form__label" for="login-password">Пароль</label>
+            <div class="auth-form__input-wrapper">
+              <span class="auth-form__icon material-symbols-outlined" aria-hidden="true">lock</span>
+              <input 
+                class="auth-form__input auth-form__input--password" 
+                id="login-password" 
+                name="password" 
+                type="password" 
+                placeholder="••••••••"
+                autocomplete="current-password"
+                required
+              />
+              <button 
+                class="auth-form__toggle" 
+                type="button" 
+                aria-label="Показать пароль"
+                data-toggle-password
+                data-target="login-password"
+              >
+                <span class="material-symbols-outlined auth-form__toggle-icon" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+            <span class="auth-form__error" id="login-password-error" hidden>Введите пароль</span>
+          </div>
+
+          <!-- ссылка "Забыли пароль?" -->
+          <div class="auth-form__actions">
+            <a class="auth-form__forgot-link" href="404.html">Забыли пароль?</a>
+          </div>
+
+          <!-- кнопка входа -->
+          <button class="auth-form__submit btn btn--accent" type="submit">Войти</button>
+
+        </form>
+
+        <!-- ссылка на регистрацию -->
+        <div class="auth-card__footer">
+          <p class="auth-card__footer-text">
+            Нет аккаунта? 
+            <a class="auth-card__register-link" href="register.html">Зарегистрироваться</a>
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <script src="js/auth.js"></script>
+  
+</body>
+</html>
